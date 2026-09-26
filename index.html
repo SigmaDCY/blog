@@ -583,7 +583,7 @@
       
         jQuery.ajax({
           type: 'GET',
-          url: 'https://hitokoto.sigmadcy.cc.cd',
+          url: 'https://v1.hitokoto.cn/',
           headers: {},
           dataType: 'json',
           success: function(result) {
@@ -607,7 +607,7 @@
           },
           error: function(xhr, status, error) {
             if (error) {
-              console.error('Failed to request https://hitokoto.sigmadcy.cc.cd:', error);
+              console.error('Failed to request https://v1.hitokoto.cn/:', error);
             }
             typing(text);
           }
